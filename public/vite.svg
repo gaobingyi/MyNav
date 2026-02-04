@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="20" x2="236" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e3f2ff"/>
+      <stop offset="0.6" stop-color="#bcdcff"/>
+      <stop offset="1" stop-color="#8cb6ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(96 88) rotate(45) scale(140 140)">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="needle" x1="120" y1="80" x2="168" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f5bff"/>
+      <stop offset="1" stop-color="#1441b7"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="216" height="216" rx="56" fill="url(#bg)"/>
+  <rect x="20" y="20" width="216" height="216" rx="56" fill="url(#glow)"/>
+  <circle cx="128" cy="128" r="76" fill="white" fill-opacity="0.7"/>
+  <circle cx="128" cy="128" r="62" fill="#ffffff" fill-opacity="0.9" stroke="#e8f0ff" stroke-width="4"/>
+  <path d="M128 66 L170 170 L128 150 L86 170 Z" fill="url(#needle)"/>
+  <circle cx="128" cy="128" r="10" fill="#0f5bff"/>
+  <circle cx="128" cy="128" r="6" fill="#ffffff"/>
+  <path d="M128 40 L134 56 L128 52 L122 56 Z" fill="#2b7bff" opacity="0.8"/>
+  <path d="M216 128 L200 134 L204 128 L200 122 Z" fill="#2b7bff" opacity="0.6"/>
+  <path d="M128 216 L122 200 L128 204 L134 200 Z" fill="#2b7bff" opacity="0.6"/>
+  <path d="M40 128 L56 122 L52 128 L56 134 Z" fill="#2b7bff" opacity="0.6"/>
+</svg>
